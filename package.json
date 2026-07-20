@@ -1,0 +1,13 @@
+{
+  "name": "nexo",
+  "version": "1.0.0",
+  "description": "Nexo — Automatizacion documental para logistica. De la bandeja de entrada al sistema logistico, sin tocar nada.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}

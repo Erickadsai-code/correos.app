@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexo · Automatización documental para logística — Lo Digitalizo</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Nexo" class="brand-mark" />
+        <div class="brand-text">
+          <span class="brand-name">Nexo</span>
+          <span class="brand-sub">Document Flow</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item is-active" data-view="dashboard">
+          <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="inbox">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span>Inbox</span>
+          <span class="nav-badge" id="navInboxBadge">0</span>
+        </button>
+        <button class="nav-item" data-view="logistics">
+          <svg viewBox="0 0 24 24"><path d="M3 3h18v4H3V3zm0 6h18v12H3V9zm4 3v6h4v-6H7zm6 0v2h4v-2h-4zm0 4v2h4v-2h-4z"/></svg>
+          <span>Logistics</span>
+        </button>
+        <button class="nav-item" data-view="flow">
+          <svg viewBox="0 0 24 24"><path d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm13 0a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM10 7h4M7 10v4m10-4v1"/></svg>
+          <span>Automation</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="conn">
+          <span class="conn-dot"></span>
+          <div class="conn-text">
+            <strong>Microsoft 365</strong>
+            <small id="connMailbox">logistica@grupotransvel.com</small>
+          </div>
+        </div>
+        <div class="powered">
+          <span class="powered-label">Powered by</span>
+          <img src="assets/logo-ld-blanco.svg" alt="Lo Digitalizo" class="powered-logo" />
+          <span class="powered-sub">Digital Marketing · Bilbao</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===================== MAIN ===================== -->
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <h1 id="pageTitle">Panel</h1>
+          <p id="pageSubtitle">Resumen de la operativa documental</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-demo" id="btnDemoEmail" title="Dispara la automatización con un correo de ejemplo">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            Simulate inbound email
+          </button>
+          <button class="btn btn-ghost" id="btnReset" title="Reiniciar la demo">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M12 5V2L8 6l4 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>
+            Reset demo
+          </button>
+          <button class="btn btn-primary" id="btnSync">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M12 5V2L8 6l4 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>
+            Sync inbox
+          </button>
+          <div class="avatar" title="Operador de logística">TV</div>
+        </div>
+      </header>
+
+      <section class="view" id="view"></section>
+    </main>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
